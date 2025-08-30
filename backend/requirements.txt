@@ -1,0 +1,22 @@
+# =============================================================
+# FILE: backend/requirements.txt
+#
+# This file lists all the Python dependencies for the backend.
+# =============================================================
+fastapi
+uvicorn
+python-dotenv
+pymupdf
+sentence-transformers
+ollama
+langchain
+langchain-community
+pydantic
+pydantic_settings
+faiss-cpu
+# You might need to install these as well, depending on your system
+# numpy
+# python-multipart
+# aiofiles
+# faiss-cpu (if you prefer this over sqlite-vec)
+#     pip install faiss-cpu
